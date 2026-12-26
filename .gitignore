@@ -1,0 +1,22 @@
+# Dipendenze e build
+node_modules/
+/.next/
+/out/
+*.tsbuildinfo
+next-env.d.ts
+
+# Primo prototipo HTML, solo locale (contiene contenuti da non pubblicare)
+/_prototipo/
+
+# Ambiente / segreti
+.env
+.env.*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.vercel
+.claude/
+npm-debug.log*
