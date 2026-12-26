@@ -16,42 +16,45 @@ export default function Kontakt() {
         <p>Eine Nachricht genügt. Montag bis Freitag, 8 bis 20 Uhr.</p>
       </Seitenkopf>
 
-      <section className="zwei">
-        <h2>Schreib oder ruf an</h2>
-        <dl className="fakten wege-liste">
-          <div>
-            <dt>WhatsApp</dt>
-            <dd>
-              <a className="weg-link" href={WHATSAPP}>
-                Nachricht an Hansi
-              </a>
-            </dd>
-          </div>
-          <div>
-            <dt>Hansi Dreifaldt, Leiter und Trainer</dt>
-            <dd>
-              <a className="weg-link" href={TEL}>
-                079 322 26 26
-              </a>
-            </dd>
-          </div>
-          <div>
-            <dt>Francesca Cerisola, Administration</dt>
-            <dd>
-              <a className="weg-link" href={TEL_BUERO}>
-                079 291 91 48
-              </a>
-            </dd>
-          </div>
-          <div>
-            <dt>E-Mail</dt>
-            <dd>
-              <a className="weg-link" href={MAIL}>
-                tshd@bluewin.ch
-              </a>
-            </dd>
-          </div>
-        </dl>
+      <section className="bild-text">
+        <img src="/img/hansi-francesca.webp" width="1024" height="768" alt="Hansi Dreifaldt und seine Frau Francesca Cerisola lachen vor einem See." />
+        <div>
+          <h2>Schreib oder ruf an</h2>
+          <dl className="fakten wege-liste">
+            <div>
+              <dt>WhatsApp</dt>
+              <dd>
+                <a className="weg-link" href={WHATSAPP}>
+                  Nachricht an Hansi
+                </a>
+              </dd>
+            </div>
+            <div>
+              <dt>Hansi Dreifaldt, Leiter und Trainer</dt>
+              <dd>
+                <a className="weg-link" href={TEL}>
+                  079 322 26 26
+                </a>
+              </dd>
+            </div>
+            <div>
+              <dt>Francesca Cerisola, Administration</dt>
+              <dd>
+                <a className="weg-link" href={TEL_BUERO}>
+                  079 291 91 48
+                </a>
+              </dd>
+            </div>
+            <div>
+              <dt>E-Mail</dt>
+              <dd>
+                <a className="weg-link" href={MAIL}>
+                  tshd@bluewin.ch
+                </a>
+              </dd>
+            </div>
+          </dl>
+        </div>
       </section>
 
       <section className="hell">
