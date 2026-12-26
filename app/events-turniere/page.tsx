@@ -39,7 +39,7 @@ export default function Events() {
           </div>
           <div>
             <dt>Kosten</dt>
-            <dd>250.– pro Woche oder 50.– pro Tag, bar während der Campwoche. Im Frühling dauert eine Woche vier Tage und kostet 200.–.</dd>
+            <dd>250.– pro Woche oder 50.– pro Tag, bar während der Campwoche. Im Frühling dauert eine Woche vier Tage und kostet 200.– (Stand 2025/26).</dd>
           </div>
           <div>
             <dt>Teilnehmer</dt>
